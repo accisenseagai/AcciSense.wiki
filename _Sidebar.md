@@ -1,0 +1,12 @@
+**[AcciSense](Home)**
+
+- [Performance and Stats](Performance-and-Stats)
+- Setup
+  - [1. Supabase and Dashboard](Setup-Supabase-and-Dashboard)
+  - [2. Camera Gateway](Setup-Camera-Gateway)
+  - [3. Camera Relays](Setup-Camera-Relays)
+  - [4. Gateway Phone](Setup-Gateway-Phone)
+  - [5. Voice Box](Setup-Voice-Box)
+  - [6. Diagnostics](Diagnostics)
+- [Pricing and Costs](Pricing-and-Costs)
+- [Back-End System](Back‐End-System)
