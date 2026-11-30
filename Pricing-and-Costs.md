@@ -2,6 +2,8 @@
 
 The data needed to price AcciSense. Prices are in Philippine pesos (PHP), VAT excluded, at **November 2026** costs. USD costs use PHP 63.8 per USD (BSP reference rate, 16 Nov 2026). Hardware and promo prices change often, so recheck before a bid.
 
+For the same system on paid production server plans, see [Live Deployment Pricing](Live-Deployment-Pricing).
+
 ## Model
 
 A **monthly per-camera service** for LGUs and road operators, on CCTV they already own. Hardware is **leased**, so a city can start without buying anything. The first buyer is a city (Batangas City pilot). Private sites follow once a public pilot proves the response time.

@@ -35,6 +35,7 @@ gateway phone ──> voice box (Mac) reads the alert into the call
   5. [Voice Box: Spoken Calls](Setup-Voice-Box)
   6. [Diagnostics](Diagnostics)
 - [Pricing and Costs](Pricing-and-Costs): the figures needed to price AcciSense as a business
+- [Live Deployment Pricing](Live-Deployment-Pricing): running it for real on paid server plans, at 32, 64 and 256 cameras
 - [Back-End System](Back‐End-System): the detector-to-database data contract
 
 ## Repository

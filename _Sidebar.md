@@ -9,4 +9,5 @@
   - [5. Voice Box](Setup-Voice-Box)
   - [6. Diagnostics](Diagnostics)
 - [Pricing and Costs](Pricing-and-Costs)
+- [Live Deployment Pricing](Live-Deployment-Pricing)
 - [Back-End System](Back‐End-System)
