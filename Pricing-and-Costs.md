@@ -112,3 +112,5 @@ From [Performance and Stats](Performance-and-Stats):
 - 10% repair reserve
 - Site-visit costs
 - 18% employer add-on
+
+All costs added up, up front and over 1 and 3 years: [Overall Deployment Cost](Overall-Deployment-Cost).

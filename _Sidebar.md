@@ -10,4 +10,5 @@
   - [6. Diagnostics](Diagnostics)
 - [Pricing and Costs](Pricing-and-Costs)
 - [Live Deployment Pricing](Live-Deployment-Pricing)
+- [Overall Deployment Cost](Overall-Deployment-Cost)
 - [Back-End System](Back‐End-System)

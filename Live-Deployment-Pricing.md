@@ -206,3 +206,5 @@ Break-even moves from 8 to **9 paying sites, about 72 cameras**. Hosting gets ch
 - 2–4 Mbit/s per camera stream;
 - about 10 cameras per rented GPU;
 - mini PC price and power for cloud-AI sites.
+
+All costs added up, up front and over 1 and 3 years: [Overall Deployment Cost](Overall-Deployment-Cost).
