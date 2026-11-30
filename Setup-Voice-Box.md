@@ -8,7 +8,7 @@ Three ways to get the Mac's voice into the call:
 |---|---|---|---|
 | **A. Mac speakers next to the phone** | Voice plus some room noise | None | Works (tested) |
 | **B. Cable with a line-to-microphone attenuator** | Voice only | TRRS splitter + attenuator | Recommended for real use |
-| **C. Bluetooth hands-free** | Voice only | None | Experimental |
+| **C. Bluetooth hands-free** | Voice only | None | Did not connect in testing (macOS 27 + OPPO Reno8 Z 5G) |
 
 ## Common setup (all three)
 
@@ -53,6 +53,13 @@ The Mac becomes the phone's Bluetooth headset, using Apple's `IOBluetoothHandsFr
 3. Unplug any cable from the phone, then make a test call.
 
 Some Mac and phone combinations connect but never open the call's audio link. The diagnostics show which step stopped. If it doesn't work, use A or B.
+
+**Tested 30 Nov 2026 (macOS 27 MacBook + OPPO Reno8 Z 5G): it did not connect.**
+
+- The phone offers the hands-free service ("Handsfree Gateway"), and the basic Bluetooth link opened.
+- But macOS never reported the hands-free connection as done or failed in more than 20 attempts. Later attempts timed out opening the link.
+- The open-source projects that make this work bypass macOS's Bluetooth stack with private interfaces, which isn't viable for AcciSense.
+- Turn the switch off, because it retries every minute.
 
 ## Why not other ways
 
