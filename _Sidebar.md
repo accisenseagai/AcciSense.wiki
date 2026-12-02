@@ -1,5 +1,6 @@
 **[AcciSense](Home)**
 
+- [AI Integration](AI-Integration)
 - [Performance and Stats](Performance-and-Stats)
 - Setup
   - [1. Supabase and Dashboard](Setup-Supabase-and-Dashboard)
