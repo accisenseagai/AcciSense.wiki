@@ -28,6 +28,7 @@ gateway phone ──> voice box (Mac) reads the alert into the call
 
 - [AI Integration](AI-Integration): how the AI sees, judges, alerts and learns (start here for the pitch)
 - [Performance and Stats](Performance-and-Stats): accuracy, speed, capacity, latency, and what was tried
+- [Libraries and Tools](Libraries-and-Tools): every library, model and service, what each does and where it is used
 - Setup:
   1. [Supabase and Dashboard](Setup-Supabase-and-Dashboard)
   2. [Camera Gateway and Scanner](Setup-Camera-Gateway)
