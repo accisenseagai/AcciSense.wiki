@@ -2,6 +2,7 @@
 
 - [AI Integration](AI-Integration)
 - [Performance and Stats](Performance-and-Stats)
+- [Progress and Roadmap](Progress-and-Roadmap)
 - [Libraries and Tools](Libraries-and-Tools)
 - Setup
   - [1. Supabase and Dashboard](Setup-Supabase-and-Dashboard)

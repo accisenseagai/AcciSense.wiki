@@ -28,6 +28,7 @@ gateway phone ──> voice box (Mac) reads the alert into the call
 
 - [AI Integration](AI-Integration): how the AI sees, judges, alerts and learns (start here for the pitch)
 - [Performance and Stats](Performance-and-Stats): accuracy, speed, capacity, latency, and what was tried
+- [Progress and Roadmap](Progress-and-Roadmap): accuracy, false alarms, training, speed and latency from the first run to now, with charts and the next steps
 - [Libraries and Tools](Libraries-and-Tools): every library, model and service, what each does and where it is used
 - Setup:
   1. [Supabase and Dashboard](Setup-Supabase-and-Dashboard)
